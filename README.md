@@ -160,6 +160,8 @@
 
   * [SerialSpan](https://github.com/eleree/SerialSpan) - Herramienta autoalojada, con backend en Go, para monitorear y compartir puertos serie de dispositivos embebidos desde el navegador; el acceso remoto requiere aprobación local y puede usar el relay del servidor si WebRTC directo no está disponible.
 
+  * [9RouterX](https://github.com/yanstd888/9routerx) - Pasarela LLM autoalojada en un único binario en Go (MIT) con panel web integrado, traducción entre APIs OpenAI/Anthropic/Gemini, 248 modelos gratuitos, failover automático y compresión reversible de contexto ([sitio web](https://9routerx.yanstd.dev))
+
 <div><hr></div>
 
 ## 🧑‍💻 Contribuir
